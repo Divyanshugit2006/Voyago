@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 850" role="img" aria-label="Voyago logo">
+<defs>
+<linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#8cf5ff"/><stop offset=".35" stop-color="#149ee7"/><stop offset="1" stop-color="#071c50"/></linearGradient>
+<linearGradient id="gold" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#ff780b"/><stop offset=".35" stop-color="#ffcf45"/><stop offset=".65" stop-color="#f78a0b"/><stop offset="1" stop-color="#55200c"/></linearGradient>
+<linearGradient id="ring"><stop stop-color="#07599b"/><stop offset=".5" stop-color="#6be9ff"/><stop offset="1" stop-color="#f98b13"/></linearGradient>
+<linearGradient id="snow" x2="0" y2="1"><stop stop-color="#f2f6ff"/><stop offset="1" stop-color="#163052"/></linearGradient>
+</defs>
+<path d="M115 176 A330 330 0 0 1 596 94 M65 305 A330 330 0 0 0 300 722 M731 321 A330 330 0 0 1 514 725" fill="none" stroke="url(#ring)" stroke-width="9" stroke-linecap="round"/>
+<path d="M300 438 355 376 380 403 430 331 477 396 497 375 555 442Z" fill="url(#snow)"/>
+<path d="M430 331 409 398 434 381 456 419 477 396Z M355 376 340 421 380 403Z" fill="#334b69"/>
+<path d="M482 438 C300 478 472 483 413 527 C382 549 345 560 320 590 L367 606 C390 570 476 544 465 511 C453 477 352 472 482 438Z" fill="url(#blue)"/>
+<path d="M270 349 Q480 314 650 125 Q512 329 278 370Z" fill="url(#gold)"/>
+<path d="M625 116 592 103 601 96 651 97 679 65 Q694 50 701 53 Q707 60 695 77 L669 110 683 157 674 166 649 131 628 149 625 166 617 170 608 147 586 139 592 131 610 132Z" fill="url(#gold)"/>
+<path d="M26 183 H128 Q190 183 222 247 L430 678 400 825 71 229Z" fill="#0a326b"/>
+<path d="M26 183 H128 Q190 183 222 247 L444 706 400 825 155 352 Q93 218 26 183Z" fill="url(#blue)"/>
+<path d="M774 183 H676 Q610 183 575 250 L360 739 400 825 733 235Z" fill="#71310e"/>
+<path d="M774 183 H676 Q610 183 575 250 L360 739 400 825 651 350 Q710 217 774 183Z" fill="url(#gold)"/>
+</svg>
